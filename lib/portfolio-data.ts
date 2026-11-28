@@ -48,7 +48,7 @@ export const workplaces: Workplace[] = [
       'Build a churn prediction model portal with insights.',
       'Schedule data pipelines with Airflow and track model experiments with MLflow.',
     ],
-    stack: ['SQL', 'ClickHouse', 'Power BI', 'Superset', 'Excel', 'MLflow', 'Airflow', 'VS Code'],
+    stack: ['SQL', 'ClickHouse', 'Power BI', 'Superset', 'Excel', 'MLflow', 'Airflow', 'VS Code', 'GitLab'],
   },
   {
     company: 'Amret MFI',
