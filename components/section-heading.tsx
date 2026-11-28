@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import { cn } from '@/lib/utils'
 
 type SectionHeadingProps = {
@@ -5,11 +6,13 @@ type SectionHeadingProps = {
   eyebrow: string
   title: string
   description?: string
+  /** Optional content shown on the right instead of (or after) the description, e.g. filters */
+  aside?: ReactNode
   id: string
   inverted?: boolean
 }
 
-export function SectionHeading({ index, eyebrow, title, description, id, inverted }: SectionHeadingProps) {
+export function SectionHeading({ index, eyebrow, title, description, aside, id, inverted }: SectionHeadingProps) {
   const muted = inverted ? 'text-background/60' : 'text-muted-foreground'
 
   return (
@@ -28,6 +31,7 @@ export function SectionHeading({ index, eyebrow, title, description, id, inverte
         </h2>
       </div>
       {description ? <p className={cn('max-w-md text-sm text-pretty leading-relaxed md:text-base short:text-sm', muted)}>{description}</p> : null}
+      {aside}
     </div>
   )
 }

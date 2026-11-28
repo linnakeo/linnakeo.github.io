@@ -25,30 +25,34 @@ export function Achievements() {
           index="04"
           eyebrow="Achievements"
           title="Achievements I've earned along the way"
-          description="Education and certifications I'm proud of."
+          aside={
+            <div className="flex flex-wrap gap-2" role="group" aria-label="Filter achievements">
+              {filters.map((f) => (
+                <button
+                  key={f}
+                  type="button"
+                  aria-pressed={filter === f}
+                  onClick={() => setFilter(f)}
+                  className={cn(
+                    'rounded-full border px-4 py-2 text-sm transition-colors short:py-1.5',
+                    filter === f
+                      ? 'border-foreground bg-foreground text-background'
+                      : 'border-foreground/15 hover:border-foreground',
+                  )}
+                >
+                  {f}
+                </button>
+              ))}
+            </div>
+          }
         />
 
-        <div className="mt-8 flex flex-wrap gap-2 short:mt-5 xshort:mt-3" role="group" aria-label="Filter achievements">
-          {filters.map((f) => (
-            <button
-              key={f}
-              type="button"
-              aria-pressed={filter === f}
-              onClick={() => setFilter(f)}
-              className={cn(
-                'rounded-full border px-4 py-2 text-sm transition-colors short:py-1.5',
-                filter === f
-                  ? 'border-foreground bg-foreground text-background'
-                  : 'border-foreground/15 hover:border-foreground',
-              )}
-            >
-              {f}
-            </button>
-          ))}
-        </div>
-
         <ul
-          className={cn('mt-6 grid gap-4 short:mt-4 xshort:gap-3 sm:grid-cols-2', achievements.length > 2 && 'lg:grid-cols-3')}
+          className={cn(
+            'mt-6 grid gap-3 short:mt-5 sm:grid-cols-2',
+            achievements.length > 2 && 'lg:grid-cols-3',
+            achievements.length > 6 && 'xl:grid-cols-4',
+          )}
           aria-live="polite"
         >
           {visible.map((item) => {
@@ -56,20 +60,20 @@ export function Achievements() {
             return (
               <li
                 key={item.title}
-                className="group flex flex-col gap-3 rounded-2xl border border-foreground/10 bg-card p-5 short:gap-3 transition-colors hover:border-accent/50"
+                className="group flex flex-col gap-3 rounded-2xl border border-foreground/10 bg-card p-4 short:py-3 transition-colors hover:border-accent/50"
               >
-                <div className="flex items-start gap-3">
-                  <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-accent/10 text-accent">
-                    <Icon className="size-5" aria-hidden="true" />
-                  </span>
-                  <div className="flex min-w-0 flex-1 flex-col gap-0.5">
-                    <p className="flex items-baseline justify-between gap-2 font-mono text-xs uppercase tracking-[0.2em] text-accent">
+                <div className="flex flex-col gap-1">
+                  <p className="flex items-center justify-between gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-accent">
+                    <span className="flex items-center gap-2">
+                      <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-accent/10">
+                        <Icon className="size-3.5" aria-hidden="true" />
+                      </span>
                       {item.category}
-                      <span className="font-serif text-xl tracking-normal text-muted-foreground normal-case">{item.year}</span>
-                    </p>
-                    <h3 className="text-lg font-medium leading-snug tracking-tight">{item.title}</h3>
-                    <p className="text-sm text-muted-foreground">{item.issuer}</p>
-                  </div>
+                    </span>
+                    <span className="font-serif text-lg tracking-normal text-muted-foreground normal-case">{item.year}</span>
+                  </p>
+                  <h3 className="mt-1 text-[15px] font-medium leading-snug tracking-tight text-pretty">{item.title}</h3>
+                  <p className="text-xs text-muted-foreground">{item.issuer}</p>
                 </div>
                 {item.description ? (
                   <p className="mt-auto text-sm leading-relaxed text-pretty">{item.description}</p>
