@@ -1,0 +1,255 @@
+export const profile = {
+  name: 'Linna Keo',
+  initials: 'LK',
+  role: 'Senior Product Engineer',
+  location: 'San Francisco, CA',
+  email: 'hello@linnakeo.dev',
+  availability: 'Open to senior & lead roles',
+  headline: 'I build calm, reliable software for teams that move fast.',
+  summary:
+    'Product engineer with 9+ years of experience shipping web platforms, design systems, and data-heavy tools across fintech, SaaS, and developer tooling. I care about the space where engineering rigor meets thoughtful user experience.',
+  stats: [
+    { value: '9+', label: 'Years of experience' },
+    { value: '4', label: 'Companies' },
+    { value: '40+', label: 'Products shipped' },
+    { value: '12', label: 'Engineers mentored' },
+  ],
+  socials: [
+    { label: 'LinkedIn', href: 'https://www.linkedin.com' },
+    { label: 'GitHub', href: 'https://github.com' },
+    { label: 'Email', href: 'mailto:hello@linnakeo.dev' },
+  ],
+}
+
+export type Workplace = {
+  company: string
+  role: string
+  period: string
+  location: string
+  type: string
+  description: string
+  highlights: string[]
+  stack: string[]
+}
+
+export const workplaces: Workplace[] = [
+  {
+    company: 'Northwind Financial',
+    role: 'Senior Product Engineer',
+    period: '2022 — Present',
+    location: 'San Francisco, CA',
+    type: 'Full-time',
+    description:
+      'Leading the frontend platform for a consumer banking app used by 2M+ customers, partnering closely with design and risk teams.',
+    highlights: [
+      'Led the rebuild of onboarding, cutting drop-off by 31%.',
+      'Introduced a shared component library adopted by 6 product teams.',
+      'Own performance budgets; improved LCP from 3.8s to 1.4s.',
+    ],
+    stack: ['TypeScript', 'React', 'Next.js', 'GraphQL', 'Postgres'],
+  },
+  {
+    company: 'Lumen Analytics',
+    role: 'Product Engineer',
+    period: '2019 — 2022',
+    location: 'Remote',
+    type: 'Full-time',
+    description:
+      'Built data visualization and reporting tools for a B2B analytics platform serving mid-market retail brands.',
+    highlights: [
+      'Designed and shipped a drag-and-drop dashboard builder.',
+      'Reduced report generation time by 60% with streaming queries.',
+      'Mentored 4 junior engineers through structured pairing.',
+    ],
+    stack: ['React', 'Node.js', 'D3', 'Python', 'AWS'],
+  },
+  {
+    company: 'Brightpath Studio',
+    role: 'Frontend Developer',
+    period: '2017 — 2019',
+    location: 'Austin, TX',
+    type: 'Full-time',
+    description:
+      'Agency work delivering marketing sites and web apps for clients in healthcare, education, and hospitality.',
+    highlights: [
+      'Delivered 20+ client projects on time and within scope.',
+      'Set up the studio’s first accessibility review process.',
+      'Built a reusable starter kit that halved project setup time.',
+    ],
+    stack: ['JavaScript', 'Vue', 'Sass', 'WordPress'],
+  },
+  {
+    company: 'Freelance',
+    role: 'Web Developer',
+    period: '2015 — 2017',
+    location: 'Austin, TX',
+    type: 'Contract',
+    description:
+      'Independent work building websites and small business tools for local startups and non-profits.',
+    highlights: [
+      'Built booking and inventory tools for 10+ small businesses.',
+      'Managed client relationships end to end, from scoping to support.',
+    ],
+    stack: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+  },
+]
+
+export type SkillGroup = {
+  title: string
+  description: string
+  skills: { name: string; level: number }[]
+}
+
+export const skillGroups: SkillGroup[] = [
+  {
+    title: 'Frontend Engineering',
+    description: 'Building fast, accessible interfaces at scale.',
+    skills: [
+      { name: 'TypeScript', level: 95 },
+      { name: 'React & Next.js', level: 95 },
+      { name: 'CSS & Tailwind', level: 90 },
+      { name: 'Accessibility (WCAG)', level: 85 },
+    ],
+  },
+  {
+    title: 'Backend & Data',
+    description: 'APIs and data layers that stay dependable.',
+    skills: [
+      { name: 'Node.js', level: 85 },
+      { name: 'GraphQL & REST', level: 85 },
+      { name: 'PostgreSQL', level: 75 },
+      { name: 'Cloud (AWS / Vercel)', level: 75 },
+    ],
+  },
+  {
+    title: 'Product & Leadership',
+    description: 'Turning ambiguity into shipped outcomes.',
+    skills: [
+      { name: 'Product thinking', level: 90 },
+      { name: 'Design systems', level: 90 },
+      { name: 'Technical mentoring', level: 85 },
+      { name: 'Cross-team delivery', level: 80 },
+    ],
+  },
+]
+
+export const tools = [
+  'Figma',
+  'Git',
+  'Storybook',
+  'Playwright',
+  'Vitest',
+  'Docker',
+  'Datadog',
+  'Linear',
+  'Notion',
+  'GitHub Actions',
+]
+
+export type Experience = {
+  title: string
+  context: string
+  year: string
+  problem: string
+  approach: string
+  impact: { value: string; label: string }[]
+  tags: string[]
+}
+
+export const experiences: Experience[] = [
+  {
+    title: 'Rebuilding digital onboarding',
+    context: 'Northwind Financial',
+    year: '2024',
+    problem:
+      'New customers abandoned a 14-step account opening flow, and identity checks often failed silently.',
+    approach:
+      'Ran research with design, collapsed the flow to 6 adaptive steps, and built resilient retry states for identity verification.',
+    impact: [
+      { value: '-31%', label: 'Drop-off' },
+      { value: '2.4x', label: 'Faster completion' },
+    ],
+    tags: ['UX Research', 'Next.js', 'Experimentation'],
+  },
+  {
+    title: 'Company-wide design system',
+    context: 'Northwind Financial',
+    year: '2023',
+    problem:
+      'Six product teams maintained separate UI kits, creating visual drift and duplicated effort.',
+    approach:
+      'Partnered with design to define tokens, built an accessible component library, and set up docs plus contribution guidelines.',
+    impact: [
+      { value: '6', label: 'Teams adopted' },
+      { value: '-40%', label: 'UI dev time' },
+    ],
+    tags: ['Design Systems', 'Storybook', 'Accessibility'],
+  },
+  {
+    title: 'Self-serve dashboard builder',
+    context: 'Lumen Analytics',
+    year: '2021',
+    problem:
+      'Customers depended on support staff to create every custom report, creating a long request backlog.',
+    approach:
+      'Designed a drag-and-drop builder with live previews and a query layer that streams results as they load.',
+    impact: [
+      { value: '-60%', label: 'Report time' },
+      { value: '+22%', label: 'Expansion revenue' },
+    ],
+    tags: ['Data Viz', 'D3', 'Performance'],
+  },
+]
+
+export type Achievement = {
+  year: string
+  title: string
+  issuer: string
+  description: string
+  category: 'Award' | 'Certification' | 'Speaking' | 'Open Source'
+}
+
+export const achievements: Achievement[] = [
+  {
+    year: '2025',
+    title: 'Engineering Excellence Award',
+    issuer: 'Northwind Financial',
+    description: 'Recognized for leading the onboarding rebuild and its measurable business impact.',
+    category: 'Award',
+  },
+  {
+    year: '2024',
+    title: 'Speaker — Design Systems Conf',
+    issuer: 'DSC San Francisco',
+    description: 'Talk on scaling accessible component libraries across multiple product teams.',
+    category: 'Speaking',
+  },
+  {
+    year: '2023',
+    title: 'AWS Certified Developer',
+    issuer: 'Amazon Web Services',
+    description: 'Associate-level certification for building and deploying cloud applications.',
+    category: 'Certification',
+  },
+  {
+    year: '2022',
+    title: 'Open source maintainer',
+    issuer: 'react-a11y-kit',
+    description: 'Maintain an accessibility toolkit with 3k+ stars and 80+ contributors.',
+    category: 'Open Source',
+  },
+  {
+    year: '2021',
+    title: 'Hackathon winner',
+    issuer: 'Lumen Analytics',
+    description: 'First place for a natural-language query prototype later shipped to customers.',
+    category: 'Award',
+  },
+  {
+    year: '2020',
+    title: 'Certified Scrum Professional',
+    issuer: 'Scrum Alliance',
+    description: 'Advanced certification in agile delivery and team facilitation.',
+    category: 'Certification',
+  },
+]
