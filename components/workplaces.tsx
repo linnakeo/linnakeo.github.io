@@ -17,7 +17,7 @@ export function Workplaces() {
           id="workplaces-title"
           index="01"
           eyebrow="Work places"
-          title="Where I've worked"
+          title="My career journey"
           description="From developer to researcher, data analyst, and data scientist — select a company to see each role in detail."
         />
 
