@@ -85,7 +85,7 @@ export const workplaces: Workplace[] = [
   {
     company: 'MAK CIRCLE Co., Ltd.',
     role: 'Python Developer',
-    period: '2022',
+    period: 'Jul 2022 — Oct 2022',
     location: 'Phnom Penh, Cambodia',
     type: 'Internship',
     description: 'Internship building a Telegram bot application with Python scripts alongside the developer team.',
