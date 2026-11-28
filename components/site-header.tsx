@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import { ArrowUpRight, Menu, X } from 'lucide-react'
 import { profile } from '@/lib/portfolio-data'
+import { ThemeToggle } from '@/components/theme-toggle'
 
 const navItems = [
   { href: '#top', label: 'About Me' },
@@ -79,6 +80,7 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <ThemeToggle />
           <a
             href={profile.linkedin}
             target="_blank"

@@ -61,6 +61,28 @@
   --radius: 0.75rem;
 }
 
+.dark {
+  color-scheme: dark;
+  --background: oklch(0.17 0.008 60);
+  --foreground: oklch(0.94 0.01 85);
+  --card: oklch(0.215 0.01 60);
+  --card-foreground: oklch(0.94 0.01 85);
+  --popover: oklch(0.215 0.01 60);
+  --popover-foreground: oklch(0.94 0.01 85);
+  --primary: oklch(0.94 0.01 85);
+  --primary-foreground: oklch(0.17 0.008 60);
+  --secondary: oklch(0.27 0.012 60);
+  --secondary-foreground: oklch(0.94 0.01 85);
+  --muted: oklch(0.27 0.012 60);
+  --muted-foreground: oklch(0.72 0.015 75);
+  --accent: oklch(0.68 0.15 45);
+  --accent-foreground: oklch(0.17 0.008 60);
+  --destructive: oklch(0.65 0.2 25);
+  --border: oklch(0.32 0.012 60);
+  --input: oklch(0.32 0.012 60);
+  --ring: oklch(0.68 0.15 45);
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
