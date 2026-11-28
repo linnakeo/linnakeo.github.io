@@ -221,6 +221,8 @@ export type Achievement = {
   issuer: string
   description: string
   category: 'Education' | 'Certification'
+  /** Certificate provider, used for filtering */
+  provider?: 'KNIME' | 'Coursera' | 'DataCamp'
 }
 
 export const achievements: Achievement[] = [
@@ -230,6 +232,7 @@ export const achievements: Achievement[] = [
     issuer: 'DataCamp · Mar 2026 · 4 hrs',
     description: '',
     category: 'Certification',
+    provider: 'DataCamp',
   },
   {
     year: '2025',
@@ -237,6 +240,7 @@ export const achievements: Achievement[] = [
     issuer: 'DataCamp · Mar 2025 · 2 hrs',
     description: '',
     category: 'Certification',
+    provider: 'DataCamp',
   },
   {
     year: '2024',
@@ -244,6 +248,7 @@ export const achievements: Achievement[] = [
     issuer: 'KNIME · Issued Jul 2024',
     description: '',
     category: 'Certification',
+    provider: 'KNIME',
   },
   {
     year: '2024',
@@ -251,6 +256,7 @@ export const achievements: Achievement[] = [
     issuer: 'KNIME · Issued Jul 2024',
     description: '',
     category: 'Certification',
+    provider: 'KNIME',
   },
   {
     year: '2024',
@@ -258,6 +264,7 @@ export const achievements: Achievement[] = [
     issuer: 'KNIME · Issued Jul 2024',
     description: '',
     category: 'Certification',
+    provider: 'KNIME',
   },
   {
     year: '2024',
@@ -265,6 +272,7 @@ export const achievements: Achievement[] = [
     issuer: 'KNIME · Issued May 2024',
     description: '',
     category: 'Certification',
+    provider: 'KNIME',
   },
   {
     year: '2024',
@@ -272,6 +280,7 @@ export const achievements: Achievement[] = [
     issuer: 'Coursera · Jan 2024',
     description: '',
     category: 'Certification',
+    provider: 'Coursera',
   },
   {
     year: '2024',
@@ -279,6 +288,7 @@ export const achievements: Achievement[] = [
     issuer: 'Coursera · Jan 2024',
     description: '',
     category: 'Certification',
+    provider: 'Coursera',
   },
   {
     year: '2023',
@@ -286,6 +296,7 @@ export const achievements: Achievement[] = [
     issuer: 'Coursera · Oct 2023',
     description: '',
     category: 'Certification',
+    provider: 'Coursera',
   },
   {
     year: '2023',
@@ -300,12 +311,13 @@ export const achievements: Achievement[] = [
     issuer: 'IBM · Coursera · Mar 2023',
     description: '',
     category: 'Certification',
+    provider: 'Coursera',
   },
   {
     year: '2022',
     title: 'Application and Web Development Professional Course',
     issuer: 'TUX Global Institute · Sep 2022',
     description: '',
-    category: 'Certification',
+    category: 'Education',
   },
 ]

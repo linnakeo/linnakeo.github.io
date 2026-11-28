@@ -11,11 +11,14 @@ const categoryIcons: Record<Achievement['category'], typeof BadgeCheck> = {
   Certification: BadgeCheck,
 }
 
-const filters = ['All', 'Education', 'Certification'] as const
+const filters = ['All', 'Education', 'KNIME', 'Coursera', 'DataCamp'] as const
 
 export function Achievements() {
   const [filter, setFilter] = useState<(typeof filters)[number]>('All')
-  const visible = filter === 'All' ? achievements : achievements.filter((a) => a.category === filter)
+  const visible =
+    filter === 'All'
+      ? achievements
+      : achievements.filter((a) => (filter === 'Education' ? a.category === 'Education' : a.provider === filter))
 
   return (
     <section aria-labelledby="achievements-title" id="achievements" className="scroll-mt-26 md:scroll-mt-28 py-12 short:py-8 xshort:py-5">
