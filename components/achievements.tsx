@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Award, BadgeCheck, Code2, Mic } from 'lucide-react'
+import { Award, BadgeCheck } from 'lucide-react'
 import { achievements, type Achievement } from '@/lib/portfolio-data'
 import { SectionHeading } from '@/components/section-heading'
 import { cn } from '@/lib/utils'
@@ -9,11 +9,9 @@ import { cn } from '@/lib/utils'
 const categoryIcons: Record<Achievement['category'], typeof Award> = {
   Award,
   Certification: BadgeCheck,
-  Speaking: Mic,
-  'Open Source': Code2,
 }
 
-const filters = ['All', 'Award', 'Certification', 'Speaking', 'Open Source'] as const
+const filters = ['All', 'Award', 'Certification'] as const
 
 export function Achievements() {
   const [filter, setFilter] = useState<(typeof filters)[number]>('All')
@@ -27,7 +25,7 @@ export function Achievements() {
           index="04"
           eyebrow="Achievements"
           title="Achievements I've earned along the way"
-          description="Awards, certifications, talks, and open source work I'm proud of."
+          description="Awards and certifications I'm proud of."
         />
 
         <div className="mt-8 flex flex-wrap gap-2 short:mt-5 xshort:mt-3" role="group" aria-label="Filter achievements">

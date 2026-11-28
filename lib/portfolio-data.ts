@@ -220,7 +220,7 @@ export type Achievement = {
   title: string
   issuer: string
   description: string
-  category: 'Award' | 'Certification' | 'Speaking' | 'Open Source'
+  category: 'Award' | 'Certification'
 }
 
 export const achievements: Achievement[] = [
@@ -232,25 +232,11 @@ export const achievements: Achievement[] = [
     category: 'Award',
   },
   {
-    year: '2024',
-    title: 'Speaker — Design Systems Conf',
-    issuer: 'DSC San Francisco',
-    description: 'Talk on scaling accessible component libraries across multiple product teams.',
-    category: 'Speaking',
-  },
-  {
     year: '2023',
     title: 'AWS Certified Developer',
     issuer: 'Amazon Web Services',
     description: 'Associate-level certification for building and deploying cloud applications.',
     category: 'Certification',
-  },
-  {
-    year: '2022',
-    title: 'Open source maintainer',
-    issuer: 'react-a11y-kit',
-    description: 'Maintain an accessibility toolkit with 3k+ stars and 80+ contributors.',
-    category: 'Open Source',
   },
   {
     year: '2021',
