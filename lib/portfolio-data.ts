@@ -220,36 +220,22 @@ export type Achievement = {
   title: string
   issuer: string
   description: string
-  category: 'Award' | 'Certification'
+  category: 'Education' | 'Certification'
 }
 
 export const achievements: Achievement[] = [
   {
-    year: '2025',
-    title: 'Engineering Excellence Award',
-    issuer: 'Northwind Financial',
-    description: 'Recognized for leading the onboarding rebuild and its measurable business impact.',
-    category: 'Award',
-  },
-  {
     year: '2023',
-    title: 'AWS Certified Developer',
-    issuer: 'Amazon Web Services',
-    description: 'Associate-level certification for building and deploying cloud applications.',
-    category: 'Certification',
+    title: 'Bachelor of Engineering in Computer Science',
+    issuer: 'Institute of Technology of Cambodia',
+    description: 'Completed July 2023.',
+    category: 'Education',
   },
   {
-    year: '2021',
-    title: 'Hackathon winner',
-    issuer: 'Lumen Analytics',
-    description: 'First place for a natural-language query prototype later shipped to customers.',
-    category: 'Award',
-  },
-  {
-    year: '2020',
-    title: 'Certified Scrum Professional',
-    issuer: 'Scrum Alliance',
-    description: 'Advanced certification in agile delivery and team facilitation.',
+    year: '2022',
+    title: 'Application and Web Development Professional Course',
+    issuer: 'TUX Global Institute',
+    description: 'Completed September 2022.',
     category: 'Certification',
   },
 ]

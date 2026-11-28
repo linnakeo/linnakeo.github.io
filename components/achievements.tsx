@@ -1,17 +1,17 @@
 'use client'
 
 import { useState } from 'react'
-import { Award, BadgeCheck } from 'lucide-react'
+import { BadgeCheck, GraduationCap } from 'lucide-react'
 import { achievements, type Achievement } from '@/lib/portfolio-data'
 import { SectionHeading } from '@/components/section-heading'
 import { cn } from '@/lib/utils'
 
-const categoryIcons: Record<Achievement['category'], typeof Award> = {
-  Award,
+const categoryIcons: Record<Achievement['category'], typeof BadgeCheck> = {
+  Education: GraduationCap,
   Certification: BadgeCheck,
 }
 
-const filters = ['All', 'Award', 'Certification'] as const
+const filters = ['All', 'Education', 'Certification'] as const
 
 export function Achievements() {
   const [filter, setFilter] = useState<(typeof filters)[number]>('All')
@@ -25,7 +25,7 @@ export function Achievements() {
           index="04"
           eyebrow="Achievements"
           title="Achievements I've earned along the way"
-          description="Awards and certifications I'm proud of."
+          description="Education and certifications I'm proud of."
         />
 
         <div className="mt-8 flex flex-wrap gap-2 short:mt-5 xshort:mt-3" role="group" aria-label="Filter achievements">
@@ -47,7 +47,10 @@ export function Achievements() {
           ))}
         </div>
 
-        <ul className="mt-6 grid gap-4 short:mt-4 xshort:gap-3 sm:grid-cols-2 lg:grid-cols-3" aria-live="polite">
+        <ul
+          className={cn('mt-6 grid gap-4 short:mt-4 xshort:gap-3 sm:grid-cols-2', achievements.length > 2 && 'lg:grid-cols-3')}
+          aria-live="polite"
+        >
           {visible.map((item) => {
             const Icon = categoryIcons[item.category]
             return (
