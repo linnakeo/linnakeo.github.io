@@ -26,7 +26,7 @@ export function Achievements() {
           id="achievements-title"
           index="04"
           eyebrow="Achievements"
-          title="Recognition along the way"
+          title="Achievements I've earned along the way"
           description="Awards, certifications, talks, and open source work I'm proud of."
         />
 
