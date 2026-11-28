@@ -9,8 +9,8 @@ export function Experiences() {
           id="experiences-title"
           index="03"
           eyebrow="Experiences"
-          title="Selected work & impact"
-          description="A closer look at projects I led — the problem, how I approached it, and what changed as a result."
+          title="Projects I'm proud of"
+          description="A closer look at key projects — the challenge, my approach, and what I delivered."
         />
 
         <ol className="mt-8 grid gap-5 short:mt-5 lg:grid-cols-3">

@@ -175,46 +175,43 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
-    title: 'Rebuilding digital onboarding',
-    context: 'Northwind Financial',
-    year: '2024',
-    problem:
-      'New customers abandoned a 14-step account opening flow, and identity checks often failed silently.',
+    title: 'Customer Clustering Model',
+    context: 'Amret MFI',
+    year: '2023 — 2026',
+    problem: 'The business needed a clearer picture of its customers to tailor products and outreach.',
     approach:
-      'Ran research with design, collapsed the flow to 6 adaptive steps, and built resilient retry states for identity verification.',
+      'Built the data model, analysed customer data, and applied K-means clustering to generate customer profiles.',
     impact: [
-      { value: '-31%', label: 'Drop-off' },
-      { value: '2.4x', label: 'Faster completion' },
+      { value: 'K-means', label: 'Clustering model' },
+      { value: 'Profiles', label: 'Customer segments' },
     ],
-    tags: ['UX Research', 'Next.js', 'Experimentation'],
+    tags: ['Python', 'SQL', 'K-means'],
   },
   {
-    title: 'Company-wide design system',
-    context: 'Northwind Financial',
+    title: 'Credit risk automation',
+    context: 'Amret MFI',
+    year: '2023 — 2026',
+    problem: 'Credit risk models had to be processed and finalised by hand every quarter.',
+    approach:
+      'Automated Probability of Default (PD), Loss Given Default (LGD), and MEV bivariate model processing in KNIME Analytics.',
+    impact: [
+      { value: 'PD · LGD', label: 'Models automated' },
+      { value: 'Quarterly', label: 'PD finalisation' },
+    ],
+    tags: ['KNIME', 'Credit Risk', 'Automation'],
+  },
+  {
+    title: 'Resume Ranking System',
+    context: 'CADT',
     year: '2023',
-    problem:
-      'Six product teams maintained separate UI kits, creating visual drift and duplicated effort.',
+    problem: 'Screening resumes against job requirements by hand is slow and inconsistent.',
     approach:
-      'Partnered with design to define tokens, built an accessible component library, and set up docs plus contribution guidelines.',
+      'Researched a system that ranks resumes against job requirements, comparing TF-IDF, GloVe, FastText, and BERT.',
     impact: [
-      { value: '6', label: 'Teams adopted' },
-      { value: '-40%', label: 'UI dev time' },
+      { value: '4', label: 'NLP techniques compared' },
+      { value: 'BERT', label: 'Transformer model' },
     ],
-    tags: ['Design Systems', 'Storybook', 'Accessibility'],
-  },
-  {
-    title: 'Self-serve dashboard builder',
-    context: 'Lumen Analytics',
-    year: '2021',
-    problem:
-      'Customers depended on support staff to create every custom report, creating a long request backlog.',
-    approach:
-      'Designed a drag-and-drop builder with live previews and a query layer that streams results as they load.',
-    impact: [
-      { value: '-60%', label: 'Report time' },
-      { value: '+22%', label: 'Expansion revenue' },
-    ],
-    tags: ['Data Viz', 'D3', 'Performance'],
+    tags: ['Python', 'NLP', 'BERT'],
   },
 ]
 
