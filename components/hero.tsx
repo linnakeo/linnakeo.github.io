@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { asset } from '@/lib/utils'
 import { ArrowDownRight } from 'lucide-react'
 import { profile } from '@/lib/portfolio-data'
 
@@ -59,7 +60,7 @@ export function Hero() {
         <div className="relative md:-mt-4">
           <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-muted">
             <Image
-              src="/images/portrait.png"
+              src={asset('/images/portrait.png')}
               alt={`Portrait of ${profile.name}`}
               fill
               priority
