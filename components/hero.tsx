@@ -52,6 +52,7 @@ export function Hero() {
           <div className={`flex flex-wrap items-center gap-3 ${rise}`} style={delay(600)}>
             <a
               href="#experiences"
+              data-track="click_view_experience"
               className="group/btn inline-flex items-center gap-2 rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background transition-all duration-300 hover:-translate-y-0.5 hover:bg-accent hover:shadow-lg hover:shadow-accent/25"
             >
               View my experience
@@ -62,6 +63,8 @@ export function Hero() {
             </a>
             <a
               href={`mailto:${profile.email}`}
+              data-track="click_email"
+              data-track-label="About Me button"
               className="inline-flex items-center rounded-full border border-foreground/20 px-6 py-3 text-sm font-medium transition-all duration-300 hover:-translate-y-0.5 hover:border-accent hover:text-accent"
             >
               {profile.email}

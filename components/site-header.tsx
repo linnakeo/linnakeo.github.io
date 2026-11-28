@@ -85,6 +85,8 @@ export function SiteHeader() {
             href={profile.linkedin}
             target="_blank"
             rel="noopener noreferrer"
+            data-track="click_get_in_touch"
+            data-track-label="Header (desktop)"
             className="hidden items-center gap-1.5 rounded-full bg-accent px-5 py-2 font-serif text-[22px] italic text-accent-foreground transition-opacity hover:opacity-90 lg:inline-flex"
           >
             Get in touch
@@ -122,6 +124,8 @@ export function SiteHeader() {
                 href={profile.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
+                data-track="click_get_in_touch"
+                data-track-label="Header (mobile menu)"
                 className="mt-4 mb-2 inline-flex items-center gap-1.5 rounded-full bg-accent px-5 py-3 text-base font-medium text-accent-foreground"
               >
                 Get in touch
