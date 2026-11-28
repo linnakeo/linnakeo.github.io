@@ -17,7 +17,6 @@ export const profile = {
   ],
   socials: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com/feed/foryou/' },
-    { label: 'GitHub', href: 'https://github.com' },
     { label: 'Email', href: 'mailto:linnakeo.work@gmail.com' },
   ],
 }
