@@ -13,7 +13,7 @@ const instrumentSerif = Instrument_Serif({
 })
 
 export const metadata: Metadata = {
-  title: 'Linna Keo — Senior Product Engineer',
+  title: 'Linna Keo — Specialist Advanced Analyst and Data Scientist',
   description:
     'Personal portfolio of Linna Keo: about me, work places, skills, professional experience, and achievements.',
   generator: 'v0.app',

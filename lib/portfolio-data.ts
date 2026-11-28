@@ -1,17 +1,17 @@
 export const profile = {
   name: 'Linna Keo',
   initials: 'LK',
-  role: 'Senior Product Engineer',
+  role: 'Specialist Advanced Analyst and Data Scientist',
   location: 'San Francisco, CA',
   email: 'hello@linnakeo.dev',
   availability: 'Open to senior & lead roles',
-  headline: 'I build calm, reliable software for teams that move fast.',
+  headline: 'I turn raw data into clear decisions teams can trust.',
   summary:
-    'Product engineer with 3+ years of experience shipping web platforms, design systems, and data-heavy tools across fintech, SaaS, and developer tooling. I care about the space where engineering rigor meets thoughtful user experience.',
+    'Data analyst and data scientist with 4+ years of experience delivering data design, dashboards, data reports, and model automation. I turn complex data into clear insights and reliable, automated workflows that help teams make better decisions.',
   stats: [
-    { value: '3+', label: 'Years of experience' },
+    { value: '4+', label: 'Years of experience' },
     { value: '3', label: 'Companies' },
-    { value: '40+', label: 'Products shipped' },
+    { value: '10+', label: 'Projects delivered' },
     { value: '2', label: 'Colleges' },
   ],
   socials: [

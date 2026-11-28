@@ -34,7 +34,7 @@ export function Hero() {
               id="hero-title"
               className="font-serif text-5xl leading-[0.95] tracking-tight text-balance sm:text-6xl lg:text-7xl short:text-5xl short:lg:text-6xl"
             >
-              I build <em className="text-accent">calm, reliable</em> software for teams that move fast.
+              I turn <em className="text-accent">raw data</em> into clear decisions teams can trust.
             </h1>
           </div>
 
@@ -69,8 +69,8 @@ export function Hero() {
             />
           </div>
           <div className="absolute -bottom-5 left-5 rounded-xl bg-foreground px-4 py-3 text-background shadow-lg">
-            <p className="font-serif text-3xl leading-none">3+ yrs</p>
-            <p className="mt-1 text-xs text-background/70">shipping products</p>
+            <p className="font-serif text-3xl leading-none">4+ yrs</p>
+            <p className="mt-1 text-xs text-background/70">turning data into insight</p>
           </div>
         </div>
       </div>
