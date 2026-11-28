@@ -142,7 +142,7 @@ export function Workplaces() {
                     <li
                       key={s}
                       style={{ animationDelay: `${400 + i * 60}ms` }}
-                      className="animate-in rounded-full border border-foreground/15 px-3 py-1 text-sm transition-colors fill-mode-both zoom-in-90 fade-in duration-300 hover:border-accent hover:bg-accent hover:text-accent-foreground motion-reduce:animate-none"
+                      className="animate-in rounded-full border border-foreground/15 px-3 py-1 text-sm short:px-2.5 short:text-xs transition-colors fill-mode-both zoom-in-90 fade-in duration-300 hover:border-accent hover:bg-accent hover:text-accent-foreground motion-reduce:animate-none"
                     >
                       {s}
                     </li>
