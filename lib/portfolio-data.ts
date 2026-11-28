@@ -40,13 +40,16 @@ export const workplaces: Workplace[] = [
     location: 'Phnom Penh, Cambodia',
     type: 'Full-time',
     description:
-      'Turning telecom data into insight for business teams through data design, dashboards, reporting, and automated models.',
+      'Support business teams with data, turning telecom data into insight and machine learning models for customer analytics.',
     highlights: [
-      'Design data models and build dashboards that track key business performance.',
-      'Deliver data reports that help teams make faster, better-informed decisions.',
-      'Automate recurring analysis and model workflows to save manual effort.',
+      'Support business data requirements with analysis that turns data into insight.',
+      'Build a churn prediction model to identify customers at risk of leaving.',
+      'Develop customer segmentation to support targeted marketing and offers.',
+      'Build Customer 360 profiles that combine usage, billing, and behaviour data.',
+      'Create Power BI and Superset dashboards and reports for business teams.',
+      'Schedule data pipelines with Airflow and track model experiments with MLflow.',
     ],
-    stack: ['SQL', 'Python', 'Power BI', 'Excel'],
+    stack: ['SQL', 'ClickHouse', 'Power BI', 'Superset', 'Excel', 'MLflow', 'Airflow', 'VS Code'],
   },
   {
     company: 'Amret MFI',
