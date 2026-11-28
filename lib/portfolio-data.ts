@@ -43,10 +43,9 @@ export const workplaces: Workplace[] = [
       'Support business teams with data, turning telecom data into insight and machine learning models for customer analytics.',
     highlights: [
       'Support business data requirements with analysis that turns data into insight.',
-      'Build a churn prediction model to identify customers at risk of leaving.',
-      'Develop customer segmentation to support targeted marketing and offers.',
-      'Build Customer 360 profiles that combine usage, billing, and behaviour data.',
-      'Create Power BI and Superset dashboards and reports for business teams.',
+      'Build a daily customer churn dashboard with insights.',
+      'Experiment with churn prediction models to identify customers at risk of leaving.',
+      'Build a churn prediction model portal with insights.',
       'Schedule data pipelines with Airflow and track model experiments with MLflow.',
     ],
     stack: ['SQL', 'ClickHouse', 'Power BI', 'Superset', 'Excel', 'MLflow', 'Airflow', 'VS Code'],
