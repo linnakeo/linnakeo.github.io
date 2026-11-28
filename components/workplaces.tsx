@@ -115,14 +115,19 @@ export function Workplaces() {
 
               <p className="max-w-2xl leading-relaxed text-pretty md:text-lg short:text-base">{current.description}</p>
 
-              <ul className="flex flex-col gap-2">
+              <ul
+                className={cn(
+                  'grid gap-2',
+                  current.highlights.length > 3 && 'text-sm leading-snug lg:grid-cols-2 lg:gap-x-6 lg:gap-y-3',
+                )}
+              >
                 {current.highlights.map((h, i) => (
                   <li
                     key={h}
                     style={{ animationDelay: `${150 + i * 100}ms` }}
-                    className="flex animate-in gap-3 leading-relaxed fill-mode-both fade-in slide-in-from-bottom-3 duration-500 motion-reduce:animate-none"
+                    className="flex animate-in gap-3 fill-mode-both fade-in slide-in-from-bottom-3 duration-500 motion-reduce:animate-none"
                   >
-                    <span className="mt-1 flex size-5 shrink-0 items-center justify-center rounded-full bg-accent/10 text-accent">
+                    <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-accent/10 text-accent">
                       <Check className="size-3" aria-hidden="true" />
                     </span>
                     {h}

@@ -51,30 +51,34 @@ export const workplaces: Workplace[] = [
   {
     company: 'Amret MFI',
     role: 'Senior Advanced Analyst',
-    period: '2023 — 2026',
+    period: 'Mar 2023 — 2026',
     location: 'Phnom Penh, Cambodia',
     type: 'Full-time',
     description:
-      'Delivered advanced analytics for a microfinance institution, supporting business, credit, and management teams with data.',
+      'Built data models, credit risk automation, and monitoring systems for a microfinance institution.',
     highlights: [
-      'Built dashboards and data reports for management and business units.',
-      'Developed and automated analytical and data science models.',
-      'Partnered with stakeholders to turn business questions into data solutions.',
+      'Customer Clustering Model: K-means clustering to generate customer profiles.',
+      'Credit risk automation in KNIME: quarterly PD, LGD, and MEV bivariate models.',
+      'Application Scorecard model: data model, criteria, and feature engineering.',
+      'Early Warning System and Smart Notification for monitoring loan customers.',
+      'Restructure Loan PAR30: loan status models (downgrade, monitoring, upgrade).',
+      'Ad-hoc data extraction and EDA to support business decisions.',
     ],
-    stack: ['SQL', 'Python', 'Power BI', 'Machine Learning'],
+    stack: ['Python', 'SQL', 'KNIME', 'K-means', 'Power BI', 'Excel'],
   },
   {
     company: 'Cambodia Academy of Digital Technology',
     role: 'Researcher',
-    period: '2023',
+    period: 'Mar 2023 — Jul 2023',
     location: 'Phnom Penh, Cambodia',
     type: 'Part-time',
-    description: 'Part-time research role applying data analysis and data science methods to research projects.',
+    description:
+      'Researched a Resume Ranking System that ranks candidate resumes against job requirements using Natural Language Processing.',
     highlights: [
-      'Collected, cleaned, and analysed data for research projects.',
-      'Presented findings through clear reports and visualizations.',
+      'Built resume ranking using four NLP techniques: TF-IDF, GloVe, FastText, and BERT.',
+      'Compared how each technique matches resumes to job requirements.',
     ],
-    stack: ['Python', 'Data Analysis', 'Research'],
+    stack: ['Python', 'NLP', 'TF-IDF', 'GloVe', 'FastText', 'BERT'],
   },
   {
     company: 'MAK CIRCLE Co., Ltd.',
@@ -88,6 +92,16 @@ export const workplaces: Workplace[] = [
       'Worked with the team on testing, version control, and code review.',
     ],
     stack: ['Python', 'Telegram Bot API', 'Git'],
+  },
+  {
+    company: 'TUX Global Institute',
+    role: 'Computer Science — Data Science Project',
+    period: 'Dec 2021 — Feb 2022',
+    location: 'Phnom Penh, Cambodia',
+    type: 'Project',
+    description: 'Data science project analysing and visualising a dataset of bank customers.',
+    highlights: ['Developed a model to analyse and visualise a dataset of bank customers.'],
+    stack: ['Python', 'Data Analysis', 'Data Visualization'],
   },
 ]
 
