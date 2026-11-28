@@ -69,7 +69,7 @@ export function Hero() {
             />
           </div>
           <div className="absolute -bottom-5 left-5 rounded-xl bg-foreground px-4 py-3 text-background shadow-lg">
-            <p className="font-serif text-3xl leading-none">9+ yrs</p>
+            <p className="font-serif text-3xl leading-none">3+ yrs</p>
             <p className="mt-1 text-xs text-background/70">shipping products</p>
           </div>
         </div>

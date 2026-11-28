@@ -7,12 +7,12 @@ export const profile = {
   availability: 'Open to senior & lead roles',
   headline: 'I build calm, reliable software for teams that move fast.',
   summary:
-    'Product engineer with 9+ years of experience shipping web platforms, design systems, and data-heavy tools across fintech, SaaS, and developer tooling. I care about the space where engineering rigor meets thoughtful user experience.',
+    'Product engineer with 3+ years of experience shipping web platforms, design systems, and data-heavy tools across fintech, SaaS, and developer tooling. I care about the space where engineering rigor meets thoughtful user experience.',
   stats: [
-    { value: '9+', label: 'Years of experience' },
-    { value: '4', label: 'Companies' },
+    { value: '3+', label: 'Years of experience' },
+    { value: '3', label: 'Companies' },
     { value: '40+', label: 'Products shipped' },
-    { value: '12', label: 'Engineers mentored' },
+    { value: '2', label: 'Colleges' },
   ],
   socials: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com' },
