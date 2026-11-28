@@ -71,7 +71,9 @@ export function Achievements() {
                     <p className="text-sm text-muted-foreground">{item.issuer}</p>
                   </div>
                 </div>
-                <p className="mt-auto text-sm leading-relaxed text-pretty">{item.description}</p>
+                {item.description ? (
+                  <p className="mt-auto text-sm leading-relaxed text-pretty">{item.description}</p>
+                ) : null}
               </li>
             )
           })}

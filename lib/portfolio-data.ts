@@ -225,17 +225,45 @@ export type Achievement = {
 
 export const achievements: Achievement[] = [
   {
+    year: '2024',
+    title: 'Machine Learning in KNIME Analytics Platform',
+    issuer: 'KNIME · Issued Jul 2024',
+    description: '',
+    category: 'Certification',
+  },
+  {
+    year: '2024',
+    title: 'Proficiency in KNIME Software for Collaboration and Productionization',
+    issuer: 'KNIME · Issued Jul 2024',
+    description: '',
+    category: 'Certification',
+  },
+  {
+    year: '2024',
+    title: 'Advanced Proficiency in KNIME Analytics Platform',
+    issuer: 'KNIME · Issued Jul 2024',
+    description: '',
+    category: 'Certification',
+  },
+  {
+    year: '2024',
+    title: 'Basic Proficiency in KNIME Analytics Platform',
+    issuer: 'KNIME · Issued May 2024',
+    description: '',
+    category: 'Certification',
+  },
+  {
     year: '2023',
     title: 'Bachelor of Engineering in Computer Science',
-    issuer: 'Institute of Technology of Cambodia',
-    description: 'Completed July 2023.',
+    issuer: 'Institute of Technology of Cambodia · Jul 2023',
+    description: '',
     category: 'Education',
   },
   {
     year: '2022',
     title: 'Application and Web Development Professional Course',
-    issuer: 'TUX Global Institute',
-    description: 'Completed September 2022.',
+    issuer: 'TUX Global Institute · Sep 2022',
+    description: '',
     category: 'Certification',
   },
 ]
