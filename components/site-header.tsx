@@ -34,8 +34,8 @@ export function SiteHeader() {
   }, [])
 
   return (
-    <header className="sticky top-0 z-50 border-b border-foreground/10 bg-background/85 backdrop-blur-md">
-      <div className="mx-auto flex h-20 max-w-6xl items-center justify-between gap-6 px-5 md:px-8">
+    <header className="sticky top-0 z-50 border-b border-foreground/10 bg-background/85 px-3 backdrop-blur-md md:px-6">
+      <div className="mx-auto flex h-20 w-full max-w-7xl items-center justify-between gap-6">
         <a href="#top" className="group flex items-center gap-3" aria-label={`${profile.name}, back to top`}>
           <span className="relative flex size-11 items-center justify-center rounded-full bg-foreground text-sm font-bold tracking-wide text-background ring-2 ring-accent/30 ring-offset-2 ring-offset-background transition-all group-hover:bg-accent group-hover:ring-accent/60">
             {profile.initials}
@@ -103,7 +103,7 @@ export function SiteHeader() {
 
       {open ? (
         <nav id="mobile-nav" aria-label="Mobile" className="border-t border-foreground/10 lg:hidden">
-          <ul className="mx-auto flex max-w-6xl flex-col px-5 py-4">
+          <ul className="mx-auto flex max-w-7xl flex-col py-4">
             {navItems.map((item) => (
               <li key={item.href} className="border-b border-foreground/10 last:border-b-0">
                 <a
