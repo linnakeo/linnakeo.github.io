@@ -82,12 +82,12 @@ export const workplaces: Workplace[] = [
     period: '2022',
     location: 'Phnom Penh, Cambodia',
     type: 'Internship',
-    description: 'Internship building and maintaining Python applications and scripts with the development team.',
+    description: 'Internship building a Telegram bot application with Python scripts alongside the developer team.',
     highlights: [
-      'Wrote Python code for internal tools and automation tasks.',
-      'Learned team development practices, version control, and code review.',
+      'Built Telegram bot features as Python scripts with the developer team.',
+      'Worked with the team on testing, version control, and code review.',
     ],
-    stack: ['Python', 'Git'],
+    stack: ['Python', 'Telegram Bot API', 'Git'],
   },
 ]
 
