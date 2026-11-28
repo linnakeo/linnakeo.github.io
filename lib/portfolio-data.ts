@@ -225,6 +225,20 @@ export type Achievement = {
 
 export const achievements: Achievement[] = [
   {
+    year: '2026',
+    title: 'Joining Data in SQL',
+    issuer: 'DataCamp · Mar 2026 · 4 hrs',
+    description: '',
+    category: 'Certification',
+  },
+  {
+    year: '2025',
+    title: 'Understanding Data Engineering',
+    issuer: 'DataCamp · Mar 2025 · 2 hrs',
+    description: '',
+    category: 'Certification',
+  },
+  {
     year: '2024',
     title: 'Machine Learning in KNIME Analytics Platform',
     issuer: 'KNIME · Issued Jul 2024',
