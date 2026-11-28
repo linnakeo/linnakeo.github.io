@@ -9,7 +9,7 @@ export function Experiences() {
           id="experiences-title"
           index="03"
           eyebrow="Experiences"
-          title="Projects I'm proud of"
+          title="Projects I've worked on"
           description="A closer look at key projects — the challenge, my approach, and what I delivered."
         />
 
