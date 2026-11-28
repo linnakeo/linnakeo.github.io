@@ -98,7 +98,7 @@ export const workplaces: Workplace[] = [
   {
     company: 'TUX Global Institute',
     role: 'Computer Science — Data Science Project',
-    period: 'Dec 2021 — Feb 2022',
+    period: 'Sep 2021 — Sep 2022',
     location: 'Phnom Penh, Cambodia',
     type: 'Project',
     description: 'Data science project analysing and visualising a dataset of bank customers.',
