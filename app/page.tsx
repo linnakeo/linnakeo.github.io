@@ -19,7 +19,7 @@ export default function Page() {
   return (
     <>
       <SiteHeader />
-      <main className="flex flex-col gap-6 px-3 py-6 md:gap-8 md:px-6 md:py-8">
+      <main className="flex flex-col gap-6 px-3 pt-8 pb-6 md:gap-8 md:px-6 md:pt-12 md:pb-8">
         <SectionFrame>
           <Hero />
         </SectionFrame>
