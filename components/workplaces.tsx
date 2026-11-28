@@ -11,7 +11,7 @@ export function Workplaces() {
   const current = workplaces[active]
 
   return (
-    <section aria-labelledby="workplaces-title" className="scroll-mt-26 md:scroll-mt-28 py-20" id="workplaces">
+    <section aria-labelledby="workplaces-title" className="scroll-mt-26 md:scroll-mt-28 py-12 short:py-8 xshort:py-5" id="workplaces">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionHeading
           id="workplaces-title"
@@ -21,7 +21,7 @@ export function Workplaces() {
           description="A decade across fintech, analytics, and agency teams — select a company to see the role in detail."
         />
 
-        <div className="mt-12 grid gap-8 md:grid-cols-[minmax(0,320px)_1fr]">
+        <div className="mt-8 grid gap-6 short:mt-5 md:grid-cols-[minmax(0,300px)_1fr]">
           <div role="tablist" aria-label="Companies" aria-orientation="vertical" className="flex flex-col">
             {workplaces.map((place, i) => {
               const selected = i === active
@@ -45,7 +45,7 @@ export function Workplaces() {
                     }
                   }}
                   className={cn(
-                    'group relative isolate flex items-center justify-between gap-4 overflow-hidden border-b border-foreground/10 py-5 pr-4 pl-5 text-left transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent',
+                    'group relative isolate flex items-center justify-between gap-4 overflow-hidden border-b border-foreground/10 py-4 pr-4 pl-5 short:py-3 text-left transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent',
                     selected ? 'text-foreground' : 'text-muted-foreground hover:text-foreground',
                   )}
                 >
@@ -71,7 +71,7 @@ export function Workplaces() {
                   >
                     <span
                       className={cn(
-                        'font-serif text-2xl leading-tight transition-colors duration-300',
+                        'font-serif text-2xl leading-tight transition-colors short:text-xl duration-300',
                         selected ? 'text-accent italic' : 'group-hover:text-accent',
                       )}
                     >
@@ -97,15 +97,15 @@ export function Workplaces() {
             id="workplace-panel"
             role="tabpanel"
             aria-labelledby={`workplace-tab-${active}`}
-            className="rounded-2xl border border-foreground/10 bg-card p-6 md:p-10"
+            className="rounded-2xl border border-foreground/10 bg-card p-6 md:p-8 short:p-6"
           >
             <div
               key={current.company}
-              className="flex animate-in flex-col gap-8 fade-in slide-in-from-right-6 duration-500 ease-out motion-reduce:animate-none"
+              className="flex animate-in flex-col gap-5 short:gap-4 fade-in slide-in-from-right-6 duration-500 ease-out motion-reduce:animate-none"
             >
               <div className="flex flex-wrap items-start justify-between gap-4">
                 <div className="flex flex-col gap-2">
-                  <h3 className="text-2xl font-medium tracking-tight md:text-3xl">{current.role}</h3>
+                  <h3 className="text-2xl font-medium tracking-tight md:text-3xl short:text-2xl">{current.role}</h3>
                   <p className="text-muted-foreground">
                     <span className="text-accent">@ {current.company}</span> · {current.location}
                   </p>
@@ -113,9 +113,9 @@ export function Workplaces() {
                 <span className="rounded-full bg-secondary px-3 py-1 font-mono text-xs">{current.type}</span>
               </div>
 
-              <p className="max-w-2xl text-lg leading-relaxed text-pretty">{current.description}</p>
+              <p className="max-w-2xl leading-relaxed text-pretty md:text-lg short:text-base">{current.description}</p>
 
-              <ul className="flex flex-col gap-3">
+              <ul className="flex flex-col gap-2">
                 {current.highlights.map((h, i) => (
                   <li
                     key={h}
@@ -130,7 +130,7 @@ export function Workplaces() {
                 ))}
               </ul>
 
-              <div className="flex flex-col gap-3 border-t border-foreground/10 pt-6">
+              <div className="flex flex-col gap-3 border-t border-foreground/10 pt-5 short:pt-4">
                 <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">Stack</p>
                 <ul className="flex flex-wrap gap-2">
                   {current.stack.map((s, i) => (

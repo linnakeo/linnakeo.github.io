@@ -3,6 +3,9 @@
 @import 'shadcn/tailwind.css';
 
 @custom-variant dark (&:is(.dark *));
+/* Desktop screens that are short (e.g. 1366x768 laptops): tighten spacing so each section fits one screen */
+@custom-variant short (@media (min-width: 48rem) and (max-height: 880px));
+@custom-variant xshort (@media (min-width: 48rem) and (max-height: 740px));
 
 @theme inline {
   --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;

@@ -20,7 +20,7 @@ export function Achievements() {
   const visible = filter === 'All' ? achievements : achievements.filter((a) => a.category === filter)
 
   return (
-    <section aria-labelledby="achievements-title" id="achievements" className="scroll-mt-26 md:scroll-mt-28 py-20">
+    <section aria-labelledby="achievements-title" id="achievements" className="scroll-mt-26 md:scroll-mt-28 py-12 short:py-8 xshort:py-5">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionHeading
           id="achievements-title"
@@ -30,7 +30,7 @@ export function Achievements() {
           description="Awards, certifications, talks, and open source work I'm proud of."
         />
 
-        <div className="mt-10 flex flex-wrap gap-2" role="group" aria-label="Filter achievements">
+        <div className="mt-8 flex flex-wrap gap-2 short:mt-5 xshort:mt-3" role="group" aria-label="Filter achievements">
           {filters.map((f) => (
             <button
               key={f}
@@ -38,7 +38,7 @@ export function Achievements() {
               aria-pressed={filter === f}
               onClick={() => setFilter(f)}
               className={cn(
-                'rounded-full border px-4 py-2 text-sm transition-colors',
+                'rounded-full border px-4 py-2 text-sm transition-colors short:py-1.5',
                 filter === f
                   ? 'border-foreground bg-foreground text-background'
                   : 'border-foreground/15 hover:border-foreground',
@@ -49,24 +49,26 @@ export function Achievements() {
           ))}
         </div>
 
-        <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3" aria-live="polite">
+        <ul className="mt-6 grid gap-4 short:mt-4 xshort:gap-3 sm:grid-cols-2 lg:grid-cols-3" aria-live="polite">
           {visible.map((item) => {
             const Icon = categoryIcons[item.category]
             return (
               <li
                 key={item.title}
-                className="group flex flex-col gap-6 rounded-2xl border border-foreground/10 bg-card p-6 transition-colors hover:border-accent/50"
+                className="group flex flex-col gap-3 rounded-2xl border border-foreground/10 bg-card p-5 short:gap-3 transition-colors hover:border-accent/50"
               >
-                <div className="flex items-center justify-between">
-                  <span className="flex size-11 items-center justify-center rounded-full bg-accent/10 text-accent">
+                <div className="flex items-start gap-3">
+                  <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-accent/10 text-accent">
                     <Icon className="size-5" aria-hidden="true" />
                   </span>
-                  <span className="font-serif text-3xl text-muted-foreground">{item.year}</span>
-                </div>
-                <div className="flex flex-col gap-2">
-                  <p className="font-mono text-xs uppercase tracking-[0.2em] text-accent">{item.category}</p>
-                  <h3 className="text-xl font-medium leading-snug tracking-tight">{item.title}</h3>
-                  <p className="text-sm text-muted-foreground">{item.issuer}</p>
+                  <div className="flex min-w-0 flex-1 flex-col gap-0.5">
+                    <p className="flex items-baseline justify-between gap-2 font-mono text-xs uppercase tracking-[0.2em] text-accent">
+                      {item.category}
+                      <span className="font-serif text-xl tracking-normal text-muted-foreground normal-case">{item.year}</span>
+                    </p>
+                    <h3 className="text-lg font-medium leading-snug tracking-tight">{item.title}</h3>
+                    <p className="text-sm text-muted-foreground">{item.issuer}</p>
+                  </div>
                 </div>
                 <p className="mt-auto text-sm leading-relaxed text-pretty">{item.description}</p>
               </li>

@@ -3,7 +3,7 @@ import { SectionHeading } from '@/components/section-heading'
 
 export function Skills() {
   return (
-    <section aria-labelledby="skills-title" id="skills" className="scroll-mt-26 md:scroll-mt-28 bg-foreground py-20 text-background">
+    <section aria-labelledby="skills-title" id="skills" className="scroll-mt-26 md:scroll-mt-28 bg-foreground py-12 short:py-8 xshort:py-5 text-background">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionHeading
           inverted
@@ -14,17 +14,17 @@ export function Skills() {
           description="Core strengths across engineering, data, and product — refined through years of shipping real work."
         />
 
-        <div className="mt-12 grid gap-5 md:grid-cols-3">
+        <div className="mt-8 grid gap-5 short:mt-5 md:grid-cols-3">
           {skillGroups.map((group) => (
             <article
               key={group.title}
-              className="flex flex-col gap-6 rounded-2xl border border-background/15 bg-background/[0.04] p-6 md:p-8"
+              className="flex flex-col gap-5 rounded-2xl border border-background/15 bg-background/[0.04] p-6 short:gap-4 short:p-5"
             >
               <div className="flex flex-col gap-2">
-                <h3 className="font-serif text-3xl leading-tight">{group.title}</h3>
+                <h3 className="font-serif text-3xl leading-tight short:text-2xl">{group.title}</h3>
                 <p className="text-sm text-background/60">{group.description}</p>
               </div>
-              <ul className="flex flex-col gap-5">
+              <ul className="flex flex-col gap-4 short:gap-3">
                 {group.skills.map((skill) => (
                   <li key={skill.name} className="flex flex-col gap-2">
                     <div className="flex items-center justify-between text-sm">
@@ -48,7 +48,7 @@ export function Skills() {
           ))}
         </div>
 
-        <div className="mt-12 flex flex-col gap-4 md:flex-row md:items-center md:gap-8">
+        <div className="mt-8 flex flex-col gap-4 short:mt-5 md:flex-row md:items-center md:gap-8">
           <p className="shrink-0 font-mono text-xs uppercase tracking-[0.2em] text-background/60">
             Tools I use daily
           </p>
