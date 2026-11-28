@@ -9,7 +9,7 @@ export function Skills() {
           id="skills-title"
           index="02"
           eyebrow="Skills"
-          title="What I'm good at"
+          title="Skills I bring along"
           description="Core strengths across data analysis, data science, and teamwork — built through real projects in telecom, microfinance, and research."
         />
 
