@@ -35,7 +35,7 @@ export type Workplace = {
 export const workplaces: Workplace[] = [
   {
     company: 'Cellcard',
-    role: 'Specialist Data Analytics',
+    role: 'Data Analytics Specialist',
     period: 'May 2026 — Present',
     location: 'Phnom Penh, Cambodia',
     type: 'Full-time',
