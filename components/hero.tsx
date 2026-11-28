@@ -10,35 +10,35 @@ export function Hero() {
         {profile.stats.map((stat, i) => (
           <div
             key={stat.label}
-            className={`flex flex-col gap-1 px-5 py-6 md:px-8 ${i % 2 === 1 ? 'border-l border-foreground/15' : ''} ${
+            className={`flex flex-col gap-1 px-5 py-5 md:px-8 ${i % 2 === 1 ? 'border-l border-foreground/15' : ''} ${
               i > 1 ? 'border-t border-foreground/15 md:border-t-0' : ''
             } ${i > 0 ? 'md:border-l md:border-foreground/15' : ''}`}
           >
             <dt className="order-2 text-sm text-muted-foreground">{stat.label}</dt>
-            <dd className="order-1 font-serif text-4xl leading-none md:text-5xl">{stat.value}</dd>
+            <dd className="order-1 font-serif text-4xl leading-none">{stat.value}</dd>
           </div>
         ))}
       </dl>
 
-      <div className="grid gap-12 px-5 pt-12 pb-16 md:grid-cols-[1.4fr_1fr] md:items-start md:px-8 md:pt-14 md:pb-20">
-        <div className="flex flex-col gap-8">
-          <div className="flex flex-col gap-5">
+      <div className="grid gap-10 px-5 pt-10 pb-14 md:grid-cols-[1.5fr_1fr] md:items-center md:gap-12 md:px-8 md:py-10">
+        <div className="flex flex-col gap-6">
+          <div className="flex flex-col gap-4">
             <div className="flex flex-col gap-1">
               <p className="font-mono text-xs uppercase tracking-[0.2em] text-accent">About me</p>
-              <p className="font-serif text-3xl leading-tight tracking-tight md:text-4xl">
+              <p className="font-serif text-2xl leading-tight tracking-tight md:text-3xl">
                 {profile.name} <span className="text-muted-foreground">—</span>{' '}
                 <em className="text-accent">{profile.role}</em>
               </p>
             </div>
             <h1
               id="hero-title"
-              className="font-serif text-5xl leading-[0.95] tracking-tight text-balance sm:text-6xl md:text-7xl lg:text-8xl"
+              className="font-serif text-5xl leading-[0.95] tracking-tight text-balance sm:text-6xl lg:text-7xl"
             >
               I build <em className="text-accent">calm, reliable</em> software for teams that move fast.
             </h1>
           </div>
 
-          <p className="max-w-xl text-lg leading-relaxed text-pretty text-muted-foreground">{profile.summary}</p>
+          <p className="max-w-xl text-base leading-relaxed md:text-lg text-pretty text-muted-foreground">{profile.summary}</p>
 
           <div className="flex flex-wrap items-center gap-3">
             <a
@@ -57,8 +57,8 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="relative md:-mt-4">
-          <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-muted">
+        <div className="relative mx-auto w-full max-w-sm md:max-w-none">
+          <div className="relative aspect-[4/5] overflow-hidden md:aspect-auto md:h-[min(30rem,calc(100svh-22rem))] md:min-h-80 rounded-2xl bg-muted">
             <Image
               src={asset('/images/portrait.png')}
               alt={`Portrait of ${profile.name}`}
