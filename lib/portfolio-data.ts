@@ -10,7 +10,7 @@ export const profile = {
     'Data analyst and data scientist with 4+ years of experience delivering data design, dashboards, data reports, and model automation. I turn complex data into clear insights and reliable, automated workflows that help teams make better decisions.',
   stats: [
     { value: '4+', label: 'Years of experience' },
-    { value: '3', label: 'Companies' },
+    { value: '4', label: 'Companies' },
     { value: '10+', label: 'Projects delivered' },
     { value: '2', label: 'Colleges' },
   ],
