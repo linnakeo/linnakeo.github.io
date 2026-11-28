@@ -49,7 +49,7 @@ export function Skills() {
 
         <div className="mt-8 flex flex-col gap-4 short:mt-5 md:flex-row md:items-center md:gap-8">
           <p className="shrink-0 font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
-            Tools I use daily
+            Programming Languages &amp; Tools
           </p>
           <ul className="flex flex-wrap gap-2">
             {tools.map((tool) => (
