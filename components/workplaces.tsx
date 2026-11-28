@@ -18,7 +18,7 @@ export function Workplaces() {
           index="01"
           eyebrow="Work places"
           title="Where I've worked"
-          description="A decade across fintech, analytics, and agency teams — select a company to see the role in detail."
+          description="From telecom and microfinance to research and software — select a company to see the role in detail."
         />
 
         <div className="mt-8 grid gap-6 short:mt-5 md:grid-cols-[minmax(0,300px)_1fr]">
