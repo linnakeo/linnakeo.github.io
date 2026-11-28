@@ -49,12 +49,12 @@ export function Hero() {
         <div className="relative mx-auto w-full max-w-sm md:max-w-none">
           <div className="relative aspect-[4/5] overflow-hidden md:aspect-auto md:h-[min(30rem,calc(100svh-22rem))] md:min-h-64 rounded-2xl bg-muted">
             <Image
-              src={asset('/images/portrait.png')}
+              src={asset('/images/portrait.webp')}
               alt={`Portrait of ${profile.name}`}
               fill
               priority
               sizes="(min-width: 768px) 40vw, 100vw"
-              className="object-cover"
+              className="object-cover object-[center_15%]"
             />
           </div>
           <div className="absolute -bottom-5 left-5 rounded-xl bg-foreground px-4 py-3 text-background shadow-lg">
