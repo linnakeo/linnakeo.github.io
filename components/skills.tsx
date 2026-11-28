@@ -10,7 +10,7 @@ export function Skills() {
           index="02"
           eyebrow="Skills"
           title="What I bring to a team"
-          description="Core strengths across engineering, data, and product — refined through years of shipping real work."
+          description="Core strengths across data analysis, data science, and teamwork — built through real projects in telecom, microfinance, and research."
         />
 
         <div className="mt-8 grid gap-5 short:mt-5 md:grid-cols-3">
@@ -53,7 +53,7 @@ export function Skills() {
           </p>
           <ul className="flex flex-wrap gap-2">
             {tools.map((tool) => (
-              <li key={tool} className="rounded-full border border-accent/25 bg-card px-3 py-1 text-sm">
+              <li key={tool} className="rounded-full border border-accent/25 bg-card px-3 py-1 text-sm short:px-2.5 short:text-xs">
                 {tool}
               </li>
             ))}
