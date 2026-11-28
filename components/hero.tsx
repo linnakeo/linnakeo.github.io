@@ -2,23 +2,12 @@ import Image from 'next/image'
 import { asset } from '@/lib/utils'
 import { ArrowDownRight } from 'lucide-react'
 import { profile } from '@/lib/portfolio-data'
+import { Stats } from '@/components/stats'
 
 export function Hero() {
   return (
     <section id="top" aria-labelledby="hero-title" className="scroll-mt-26 md:scroll-mt-28">
-      <dl className="grid grid-cols-2 border-b border-foreground/15 md:grid-cols-4">
-        {profile.stats.map((stat, i) => (
-          <div
-            key={stat.label}
-            className={`flex flex-col gap-1 px-5 py-5 short:py-3 md:px-8 ${i % 2 === 1 ? 'border-l border-foreground/15' : ''} ${
-              i > 1 ? 'border-t border-foreground/15 md:border-t-0' : ''
-            } ${i > 0 ? 'md:border-l md:border-foreground/15' : ''}`}
-          >
-            <dt className="order-2 text-sm text-muted-foreground">{stat.label}</dt>
-            <dd className="order-1 font-serif text-4xl leading-none">{stat.value}</dd>
-          </div>
-        ))}
-      </dl>
+      <Stats stats={profile.stats} />
 
       <div className="grid gap-10 px-5 pt-10 pb-14 md:grid-cols-[1.5fr_1fr] md:items-center md:gap-12 md:px-8 md:py-10 short:py-6">
         <div className="flex flex-col gap-6 short:gap-4">
