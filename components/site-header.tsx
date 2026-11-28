@@ -80,7 +80,9 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-2">
           <a
-            href={`mailto:${profile.email}`}
+            href={profile.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
             className="hidden items-center gap-1.5 rounded-full bg-accent px-5 py-2 font-serif text-[22px] italic text-accent-foreground transition-opacity hover:opacity-90 lg:inline-flex"
           >
             Get in touch
@@ -115,7 +117,9 @@ export function SiteHeader() {
             ))}
             <li>
               <a
-                href={`mailto:${profile.email}`}
+                href={profile.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="mt-4 mb-2 inline-flex items-center gap-1.5 rounded-full bg-accent px-5 py-3 text-base font-medium text-accent-foreground"
               >
                 Get in touch

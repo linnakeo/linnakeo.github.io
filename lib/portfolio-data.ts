@@ -4,6 +4,7 @@ export const profile = {
   role: 'Specialist Advanced Analyst and Data Scientist',
   location: 'San Francisco, CA',
   email: 'linnakeo.work@gmail.com',
+  linkedin: 'https://www.linkedin.com/feed/foryou/',
   availability: 'Open to senior & lead roles',
   headline: 'I turn raw data into clear decisions teams can trust.',
   summary:
@@ -15,7 +16,7 @@ export const profile = {
     { value: '2', label: 'Colleges' },
   ],
   socials: [
-    { label: 'LinkedIn', href: 'https://www.linkedin.com' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/feed/foryou/' },
     { label: 'GitHub', href: 'https://github.com' },
     { label: 'Email', href: 'mailto:linnakeo.work@gmail.com' },
   ],
