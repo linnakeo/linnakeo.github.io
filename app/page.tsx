@@ -9,7 +9,7 @@ import { SiteFooter } from '@/components/site-footer'
 
 function SectionFrame({ children }: { children: ReactNode }) {
   return (
-    <div className="mx-auto flex min-h-[calc(100svh-8rem)] w-full max-w-7xl flex-col overflow-hidden rounded-3xl border border-foreground/15 bg-background *:flex *:flex-1 *:flex-col *:justify-center md:min-h-[calc(100svh-9rem)]">
+    <div className="mx-auto flex min-h-[calc(100svh-8rem)] w-full max-w-7xl flex-col overflow-hidden rounded-3xl border border-foreground/15 bg-accent/[0.08] *:flex *:flex-1 *:flex-col *:justify-center md:min-h-[calc(100svh-9rem)]">
       {children}
     </div>
   )

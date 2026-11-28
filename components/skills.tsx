@@ -3,7 +3,7 @@ import { SectionHeading } from '@/components/section-heading'
 
 export function Skills() {
   return (
-    <section aria-labelledby="skills-title" id="skills" className="scroll-mt-26 md:scroll-mt-28 bg-accent/[0.08] py-12 short:py-8 xshort:py-5 text-foreground">
+    <section aria-labelledby="skills-title" id="skills" className="scroll-mt-26 md:scroll-mt-28 py-12 short:py-8 xshort:py-5 text-foreground">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionHeading
           id="skills-title"
